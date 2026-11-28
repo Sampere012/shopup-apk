@@ -18,10 +18,10 @@ Funciona sin internet: todo se guarda en el dispositivo y se sincroniza con tu n
 - **POS que no se cae sin señal**: registra ventas y cobros aunque no haya internet. Todo queda guardado en el teléfono y se sube solo al reconectar; lo que falta por subir aparece marcado como *Pendiente de subir*.
 - **Productos y stock**: busca, revisa precios y existencias por ubicación, corrige precios y cantidades desde el móvil (los cambios hechos sin conexión se reflejan al instante en la app).
 - **Pedidos e historial**: consulta y gestiona pedidos y el histórico de movimientos del negocio.
-- **Cuadre de caja**: apertura y cierre de caja desde el móvil, también sin conexión, con reconciliación automática al sincronizar.
+- **Cuadre de caja**: apertura y cierre desde el móvil, también sin conexión. Muestra las ventas del día, el efectivo y las transferencias por separado, y calcula el esperado como *apertura + efectivo vendido*; la diferencia es cierre − esperado. El historial queda agrupado por día de trabajo y los ajustes de monto se guardan en cola.
 - **Reportes**: ventas y KPIs del negocio en el momento.
 - **Roles y permisos**: Dueño, Almacenero y Vendedor con los mismos permisos que en el panel web. Quien no tiene un menú no lo ve dentro de la app.
-- **Anuncios y notificaciones** del negocio, con enlace directo a tu **tienda virtual**.
+- **Anuncios y notificaciones** del negocio, con enlace directo a tu **tienda virtual**. Los avisos también llegan a la bandeja de Android (la app ofrece un botón para activarlos y probarlos), incluso con la app cerrada.
 - **Tour guiado** por cada pantalla y **actualizaciones desde la propia app** (te avisa si quedan datos sin sincronizar antes de instalar una versión nueva).
 
 Todos los datos viven primero en el dispositivo (SQLite offline-first) y se sincronizan con el negocio configurado en tu web ShopUp.
